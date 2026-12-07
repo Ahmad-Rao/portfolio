@@ -36,8 +36,8 @@ export function DesertMonuments() {
   const material = useMemo(
     () =>
       new THREE.MeshStandardMaterial({
-        color: '#2e231b',
-        roughness: 0.96,
+        color: '#3d2e22',
+        roughness: 0.92,
         metalness: 0.02,
       }),
     [],

@@ -22,7 +22,7 @@ export function EnergyRings({ position }: { position: [number, number, number] }
           <meshBasicMaterial
             color="#D7A84C"
             transparent
-            opacity={0.5 - index * 0.12}
+            opacity={0.65 - index * 0.12}
             blending={THREE.AdditiveBlending}
             depthWrite={false}
           />

@@ -17,7 +17,8 @@ export default function Hero({ introComplete, reducedMotion }: HeroProps) {
   const [webglSupported] = useState(supportsWebGL)
   const prefersReducedMotion = usePrefersReducedMotion()
 
-  const canRender3D = webglSupported && !reducedMotion && !prefersReducedMotion
+  const motionReduced = reducedMotion || prefersReducedMotion
+  const canRender3D = webglSupported
 
   useLayoutEffect(() => {
     if (!introComplete || reducedMotion || !rootRef.current) return
@@ -45,7 +46,7 @@ export default function Hero({ introComplete, reducedMotion }: HeroProps) {
       <div className="absolute inset-0" aria-hidden="true">
         {canRender3D ? (
           <Suspense fallback={<HeroFallback />}>
-            <DesertCanvas />
+            <DesertCanvas reducedMotion={motionReduced} />
           </Suspense>
         ) : (
           <HeroFallback />

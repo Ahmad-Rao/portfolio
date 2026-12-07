@@ -91,7 +91,7 @@ export function SageEnergy({ position }: { position: [number, number, number] })
   return (
     <group position={position}>
       <mesh ref={mesh}>
-        <sphereGeometry args={[0.9, 48, 48]} />
+        <sphereGeometry args={[1.1, 48, 48]} />
         <shaderMaterial
           uniforms={uniforms}
           vertexShader={vertexShader}
@@ -101,7 +101,7 @@ export function SageEnergy({ position }: { position: [number, number, number] })
           blending={THREE.AdditiveBlending}
         />
       </mesh>
-      <pointLight intensity={16} distance={11} decay={2} color="#F0B85A" />
+      <pointLight intensity={24} distance={13} decay={2} color="#F0B85A" />
       <OrbitDust />
     </group>
   )

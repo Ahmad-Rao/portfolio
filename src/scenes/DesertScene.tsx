@@ -36,11 +36,12 @@ export function DesertScene() {
   return (
     <>
       <color attach="background" args={['#171513']} />
-      <fog attach="fog" args={['#171513', 6, 34]} />
+      <fog attach="fog" args={['#171513', 9, 42]} />
 
-      <ambientLight intensity={0.3} color="#D8CDB7" />
-      <directionalLight position={[-6, 9, 5]} intensity={1.5} color="#F0B85A" />
-      <directionalLight position={[4, 3, -6]} intensity={0.5} color="#A84439" />
+      <ambientLight intensity={0.45} color="#D8CDB7" />
+      <directionalLight position={[-6, 9, 5]} intensity={2.4} color="#F0B85A" />
+      <directionalLight position={[5, 4, -7]} intensity={0.9} color="#A84439" />
+      <directionalLight position={[0, 2, 6]} intensity={0.35} color="#D8CDB7" />
 
       <CameraRig />
       <DesertSky />
