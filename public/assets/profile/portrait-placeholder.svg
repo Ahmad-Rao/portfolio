@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="portrait-title portrait-desc">
+  <title id="portrait-title">Illustrated portrait placeholder of Mohd Ahmad</title>
+  <desc id="portrait-desc">An original abstract desert scene with a hooded silhouette, crimson scarf and a golden sphere of natural energy. Replace with a real photograph.</desc>
+  <defs>
+    <linearGradient id="portrait-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171513"/>
+      <stop offset="0.55" stop-color="#403022"/>
+      <stop offset="1" stop-color="#762A2B"/>
+    </linearGradient>
+    <radialGradient id="portrait-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F0B85A" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#D7A84C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="portrait-orb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F0B85A" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#D7A84C" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#D7A84C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="portrait-cloak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#211C18"/>
+      <stop offset="1" stop-color="#171513"/>
+    </linearGradient>
+    <linearGradient id="portrait-scarf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A84439"/>
+      <stop offset="1" stop-color="#762A2B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#portrait-sky)"/>
+  <circle cx="530" cy="320" r="230" fill="url(#portrait-sun)"/>
+  <circle cx="530" cy="320" r="62" fill="#D7A84C" opacity="0.65"/>
+
+  <g opacity="0.9">
+    <circle cx="150" cy="210" r="2" fill="#F0B85A" opacity="0.7"/>
+    <circle cx="210" cy="300" r="1.6" fill="#A84439" opacity="0.8"/>
+    <circle cx="640" cy="180" r="1.8" fill="#F0B85A" opacity="0.6"/>
+    <circle cx="690" cy="260" r="1.4" fill="#A84439" opacity="0.7"/>
+    <circle cx="110" cy="380" r="1.5" fill="#D7A84C" opacity="0.6"/>
+    <circle cx="300" cy="170" r="1.2" fill="#F0B85A" opacity="0.5"/>
+    <circle cx="700" cy="420" r="1.7" fill="#F0B85A" opacity="0.5"/>
+  </g>
+
+  <path d="M0 700 Q 180 620 380 700 T 800 680 V1000 H0 Z" fill="#762A2B" opacity="0.8"/>
+  <path d="M0 790 Q 220 700 440 790 T 800 760 V1000 H0 Z" fill="#403022"/>
+  <path d="M0 880 Q 240 820 480 880 T 800 860 V1000 H0 Z" fill="#211C18"/>
+  <path d="M0 940 Q 260 900 520 940 T 800 930 V1000 H0 Z" fill="#171513"/>
+
+  <g>
+    <path
+      d="M400 470 q 92 4 132 104 l 52 226 q 8 46 -38 46 H254 q -46 0 -38 -46 l 52 -226 q 40 -100 132 -104 z"
+      fill="url(#portrait-cloak)"
+    />
+    <path
+      d="M400 470 q 92 4 132 104 l 18 78 q -150 54 -300 0 l 18 -78 q 40 -100 132 -104 z"
+      fill="url(#portrait-scarf)"
+      opacity="0.85"
+    />
+    <path
+      d="M400 320 q 96 0 96 106 q 0 78 -96 78 q -96 0 -96 -78 q 0 -106 96 -106 z"
+      fill="#211C18"
+    />
+    <path
+      d="M400 300 q 106 0 118 120 q -28 -58 -80 -72 q -24 34 -76 40 q -34 4 -52 -12 q -14 26 -14 44 q -16 -120 104 -120 z"
+      fill="#171513"
+    />
+    <circle cx="400" cy="650" r="58" fill="url(#portrait-orb)"/>
+    <circle cx="400" cy="650" r="12" fill="#F0B85A"/>
+    <circle cx="400" cy="650" r="26" fill="none" stroke="#D7A84C" stroke-width="1" opacity="0.6"/>
+    <circle cx="400" cy="650" r="40" fill="none" stroke="#D7A84C" stroke-width="0.8" opacity="0.35"/>
+  </g>
+
+  <g opacity="0.6">
+    <path d="M120 560 q 30 -18 60 0" stroke="#D7A84C" stroke-width="1" fill="none"/>
+    <path d="M620 590 q 30 -18 60 0" stroke="#A84439" stroke-width="1" fill="none"/>
+  </g>
+</svg>
